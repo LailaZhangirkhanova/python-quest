@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+profiles/*.json
+profiles/*.tmp
+.streamlit/secrets.toml
